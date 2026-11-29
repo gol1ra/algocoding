@@ -2,7 +2,7 @@ import sys
 from math import floor
 
 
-def main(h,n,a,c):
+def main(v):
   
   def valid(moves):
     return sum([a[i] * ((moves + c[i] - 1)//c[i]) for i in range(len(c))]) >= h 
@@ -26,14 +26,9 @@ if __name__ == "__main__":
   out = []
   for _ in range(int(t)):
     n = int(sys.stdin.readline())
-    
+    v = []
     for _ in range(n):
-      [ai,bi] = [int(i) for i in sys.stdin.readline().rstrip().split()]
-      
-    c = [int(i) for i in sys.stdin.readline().rstrip().split()]
-
-    out.append(main(h,n,a,c))
-  
-  
+      v.append([int(i) for i in sys.stdin.readline().rstrip().split()])
+    out.append(main(v))
   sys.stdout.write("\n".join(map(str, out)) + "\n")
     
