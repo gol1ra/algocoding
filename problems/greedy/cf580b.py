@@ -37,6 +37,6 @@ if __name__ == "__main__":
     v.append([int(i) for i in sys.stdin.readline().rstrip().split()])
   
   
-  # print('-------------------')
+  # print('-------------------')1
   sys.stdout.write(str(main(sorted(v), d)) + "\n")
     
